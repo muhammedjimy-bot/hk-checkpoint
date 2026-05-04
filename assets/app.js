@@ -1,5 +1,5 @@
 (() => {
-  const TOTAL = 89;
+  const TOTAL = 90;
   const pad = (n) => String(n).padStart(2, '0');
   const slideUrl = (n) => `slides/slide-${pad(n)}.png`;
 

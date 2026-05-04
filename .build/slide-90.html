@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Slide 90 — Meta Collaborative Ads</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
+
+  :root {
+    --navy: #0A1340;
+    --navy-2: #141E5C;
+    --red: #E63946;
+    --yellow: #F4C430;
+    --blue: #0668E1;
+    --ink: #0F172A;
+    --muted: #64748B;
+    --line: #E2E8F0;
+    --white: #FFFFFF;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    width: 2001px;
+    height: 1125px;
+    background: #fff;
+    font-family: 'Inter', -apple-system, system-ui, sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    overflow: hidden;
+  }
+
+  .slide {
+    position: relative;
+    width: 2001px;
+    height: 1125px;
+    padding: 70px 90px 70px 90px;
+    background: #fff;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 28px;
+  }
+
+  .titles {
+    max-width: 1500px;
+  }
+
+  .eyebrow {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 14px;
+  }
+
+  h1 {
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1.15;
+    color: var(--navy);
+    letter-spacing: -0.01em;
+  }
+
+  h1 em {
+    font-style: normal;
+    color: var(--red);
+  }
+
+  .omd-logo {
+    font-family: 'Inter', sans-serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--red);
+    letter-spacing: -0.04em;
+    line-height: 1;
+    margin-top: 4px;
+  }
+
+  .body {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 56px;
+    margin-top: 22px;
+  }
+
+  /* LEFT: definition + how it works */
+  .definition {
+    background: var(--navy);
+    color: #fff;
+    padding: 40px 44px;
+    border-radius: 12px;
+    margin-bottom: 26px;
+  }
+  .definition .label {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--yellow);
+    margin-bottom: 14px;
+  }
+  .definition p {
+    font-size: 24px;
+    line-height: 1.45;
+    font-weight: 400;
+  }
+  .definition p strong { font-weight: 700; }
+
+  .how {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 30px 36px;
+  }
+  .how h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--navy);
+    margin-bottom: 18px;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+  .steps { display: flex; flex-direction: column; gap: 14px; }
+  .step {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    font-size: 17px;
+    line-height: 1.4;
+  }
+  .step .num {
+    flex: 0 0 32px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--red);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 800;
+    display: grid;
+    place-items: center;
+  }
+  .step strong { font-weight: 700; color: var(--navy); }
+
+  /* RIGHT: stats + fit */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 26px;
+  }
+  .stat {
+    background: #F8FAFC;
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--red);
+    border-radius: 10px;
+    padding: 26px 22px;
+  }
+  .stat:nth-child(2) { border-top-color: var(--yellow); }
+  .stat:nth-child(3) { border-top-color: var(--blue); }
+  .stat .value {
+    font-size: 56px;
+    font-weight: 900;
+    color: var(--navy);
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .stat .value sup { font-size: 28px; font-weight: 800; vertical-align: super; }
+  .stat .label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-top: 10px;
+    line-height: 1.3;
+  }
+
+  .fit {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+    color: #fff;
+    padding: 36px 40px;
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+  }
+  .fit::after {
+    content: '';
+    position: absolute;
+    right: -40px; bottom: -40px;
+    width: 180px; height: 180px;
+    background: var(--red);
+    border-radius: 50%;
+    opacity: 0.18;
+  }
+  .fit .label {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--yellow);
+    margin-bottom: 12px;
+  }
+  .fit h3 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    line-height: 1.25;
+  }
+  .fit p {
+    font-size: 16px;
+    line-height: 1.55;
+    color: #DCE3FF;
+  }
+  .fit .pills {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    margin-top: 16px;
+  }
+  .pill {
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+
+  /* Footer */
+  .footer {
+    position: absolute;
+    left: 90px; right: 90px; bottom: 32px;
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .footer .center {
+    flex: 1;
+    text-align: center;
+    font-weight: 500;
+  }
+  .footer .num { font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+
+  .source {
+    margin-top: 12px;
+    font-size: 11px;
+    color: var(--muted);
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="header">
+    <div class="titles">
+      <span class="eyebrow">Wayforward · Retail Activation</span>
+      <h1>Co-fund with retail partners using <em>Meta Collaborative Ads</em></h1>
+    </div>
+    <div class="omd-logo">omd</div>
+  </div>
+
+  <div class="body">
+    <div class="left">
+      <div class="definition">
+        <div class="label">What it is</div>
+        <p>A Meta partnership format where <strong>brands and retailers co-fund</strong> performance campaigns. The brand pays for media; the retailer's catalog and pixel close the sale on their own site or app.</p>
+      </div>
+
+      <div class="how">
+        <h3>How it works</h3>
+        <div class="steps">
+          <div class="step">
+            <div class="num">1</div>
+            <div><strong>Retailer</strong> creates a Catalog Segment of brand SKUs and shares it with the brand via Business Manager.</div>
+          </div>
+          <div class="step">
+            <div class="num">2</div>
+            <div><strong>Brand</strong> launches an Advantage+ Catalog or Sales campaign against that segment from its own ad account.</div>
+          </div>
+          <div class="step">
+            <div class="num">3</div>
+            <div><strong>Retailer pixel</strong> attributes purchases — both sides see catalog-level ROAS in Ads Manager.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="stats">
+        <div class="stat">
+          <div class="value">+12<sup>%</sup></div>
+          <div class="label">Traffic uplift in first month</div>
+        </div>
+        <div class="stat">
+          <div class="value">+10<sup>%</sup></div>
+          <div class="label">Conversion lift in first month</div>
+        </div>
+        <div class="stat">
+          <div class="value">2.37<sup>×</sup></div>
+          <div class="label">ROAS on catalog campaigns</div>
+        </div>
+      </div>
+
+      <div class="fit">
+        <div class="label">Fit for Hayat Kimya</div>
+        <h3>Bebem · Molfix · Familia listed across major retail partners</h3>
+        <p>Co-fund with retail partners that already carry Hayat SKUs. Brand budget extends retailer media; retailer fulfils. Lower CAC than D2C.com routes, faster than building owned commerce inventory.</p>
+        <div class="pills">
+          <span class="pill">Carrefour</span>
+          <span class="pill">Amazon</span>
+          <span class="pill">Trendyol</span>
+          <span class="pill">Noon</span>
+          <span class="pill">Hepsiburada</span>
+        </div>
+      </div>
+
+      <div class="source">Source: Meta Business — facebook.com/business/tools/collaborative-ads. Benchmarks reflect Meta-published averages; performance varies by category and retailer.</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div>©2026 OMD Worldwide</div>
+    <div class="center">Confidential — Not for Public Consumption or Distribution</div>
+    <div class="num">90</div>
+  </div>
+</div>
+</body>
+</html>
