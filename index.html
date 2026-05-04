@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HK — Checkpoint &amp; Wayforward</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main id="stage" aria-label="presentation">
+  <img id="slide" alt="" decoding="async">
+  <div id="hint" class="hint">← →  Space  F  V  Esc</div>
+</main>
+
+<nav id="chrome" aria-label="controls">
+  <button id="prev" type="button" aria-label="previous slide">‹</button>
+  <span id="counter" aria-live="polite">1 / 1</span>
+  <button id="next" type="button" aria-label="next slide">›</button>
+  <button id="videoBtn" type="button" aria-label="videos">Videos</button>
+  <button id="fsBtn" type="button" aria-label="fullscreen">⤢</button>
+</nav>
+
+<dialog id="videos" aria-label="video appendix">
+  <header>
+    <h2>Embedded videos</h2>
+    <button id="videosClose" type="button" aria-label="close">✕</button>
+  </header>
+  <div class="grid">
+    <figure><video src="media/video-01.mp4" controls preload="metadata"></video><figcaption>Video 1</figcaption></figure>
+    <figure><video src="media/video-02.mp4" controls preload="metadata"></video><figcaption>Video 2</figcaption></figure>
+    <figure><video src="media/video-03.mp4" controls preload="metadata"></video><figcaption>Video 3</figcaption></figure>
+    <figure><video src="media/video-04.mp4" controls preload="metadata"></video><figcaption>Video 4</figcaption></figure>
+  </div>
+</dialog>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
